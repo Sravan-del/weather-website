@@ -4,7 +4,7 @@ function search() {
 
     localStorage.setItem("city",city);
 
-     const apikey = "2ca1130fa1174a3ca24170029260906";
+     const apikey = ""'
 
      const url =
     `https://api.weatherapi.com/v1/current.json?key=${apikey}&q=${city}`;
